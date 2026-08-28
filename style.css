@@ -1,0 +1,1269 @@
+/* =========================================================
+   MADEBYFIONA — GLOBAL
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    background: #f8f6f3;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   PAGE SYSTEM
+   ========================================================= */
+
+.page {
+    display: none;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+}
+
+.page.active {
+    display: flex;
+}
+
+
+/* Normal pages */
+
+.page > .content {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 24px;
+}
+
+
+/* =========================================================
+   GENERAL TEXT BOX
+   ========================================================= */
+
+.text-box {
+    width: min(560px, 100%);
+    padding: 42px 38px;
+
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 24px;
+
+    text-align: center;
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.08);
+
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.text-box h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin-bottom: 16px;
+    line-height: 1.15;
+}
+
+.text-box h2 {
+    font-size: 21px;
+    margin-bottom: 14px;
+}
+
+.text-box p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   INPUTS
+   ========================================================= */
+
+input {
+    width: 100%;
+    padding: 14px 17px;
+
+    border: 1px solid #d7d7d7;
+    border-radius: 12px;
+
+    outline: none;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+
+    background: #fafafa;
+
+    transition: 0.2s ease;
+}
+
+input:focus {
+    border-color: #999;
+    background: white;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+button {
+    border: none;
+    border-radius: 12px;
+
+    padding: 13px 22px;
+
+    background: #222;
+    color: white;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   PAGE 1
+   ========================================================= */
+
+#welcomeGif {
+    display: block;
+    width: min(260px, 70vw);
+    max-width: 100%;
+    margin: 0 auto 22px;
+}
+
+#page1 .text-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#page1 .text-box input {
+    margin: 8px 0 14px;
+}
+
+
+/* =========================================================
+   PAGE 2
+   ========================================================= */
+
+#jumpingGif {
+    width: min(220px, 65vw);
+    max-width: 100%;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+
+/* =========================================================
+   PIN PAGE — UPGRADED
+   ========================================================= */
+
+#page3pin {
+    background:
+        radial-gradient(circle at top, #ffffff 0%, #f8f6f3 55%, #eeeeeb 100%);
+}
+
+#page3pin .content {
+    padding: 30px 20px;
+}
+
+.pin-box {
+    width: min(470px, 100%);
+    padding: 46px 38px;
+
+    position: relative;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Lock */
+
+.lock-icon {
+    width: 72px;
+    height: 72px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 18px;
+
+    background: #f1f1ef;
+    border-radius: 50%;
+
+    font-size: 34px;
+}
+
+
+/* PIN heading */
+
+.pin-box h1 {
+    margin-bottom: 8px;
+}
+
+.pin-title {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.pin-hint {
+    padding: 14px 15px;
+
+    background: #f5f5f3;
+    border-radius: 12px;
+
+    color: #555;
+
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+
+    margin-bottom: 20px;
+}
+
+.pin-hint span {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    color: #999;
+}
+
+
+/* PIN input */
+
+#pinInput {
+    text-align: center;
+
+    font-size: 22px;
+    letter-spacing: 8px;
+
+    height: 54px;
+
+    background: #fafafa;
+}
+
+#pinInput::placeholder {
+    font-size: 14px;
+    letter-spacing: 0;
+    color: #aaa;
+}
+
+
+/* Error */
+
+#pinError {
+    min-height: 24px;
+    margin: 10px 0 2px;
+
+    font-size: 13px;
+    color: #c44;
+
+    text-align: center;
+}
+
+
+/* Unlock */
+
+.unlock-button {
+    width: 100%;
+    margin-top: 8px;
+    padding: 15px;
+
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   PAGE 3 NO
+   ========================================================= */
+
+#sadGif {
+    width: min(240px, 70vw);
+    max-width: 100%;
+    display: block;
+    margin: 0 auto 18px;
+}
+
+#page3no .text-box p {
+    margin: 18px 0 22px;
+}
+
+
+/* =========================================================
+   💌 LETTER PAGE
+   ========================================================= */
+
+/*
+IMPORTANT:
+The letter page gets its OWN layout.
+It is NOT using the normal centered .content behavior.
+*/
+
+.letter-page {
+    display: none;
+
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #ffffff 0%,
+            #f8f6f3 45%,
+            #eeeae5 100%
+        );
+}
+
+.letter-page.active {
+    display: block;
+}
+
+
+/*
+This is the important fix.
+
+The content now has a fixed centered column instead of
+trying to center a huge letter inside a flex container.
+*/
+
+.letter-page .letter-content {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding:
+        60px
+        max(20px, 4vw)
+        80px;
+}
+
+
+/* =========================================================
+   CLOSED ENVELOPE
+   ========================================================= */
+
+.letter-envelope {
+    width: min(430px, 88vw);
+    height: 270px;
+
+    margin: auto;
+
+    position: relative;
+
+    cursor: pointer;
+
+    flex-shrink: 0;
+
+    transition:
+        transform 0.3s ease,
+        filter 0.3s ease;
+}
+
+.letter-envelope:hover {
+    transform: translateY(-6px) rotate(-1deg);
+    filter: drop-shadow(0 15px 18px rgba(0, 0, 0, 0.12));
+}
+
+
+/* Envelope body */
+
+.envelope-paper {
+    position: absolute;
+
+    inset: 0;
+
+    background: #fff;
+
+    border: 1px solid #ddd;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.12);
+
+    overflow: hidden;
+}
+
+
+/* Fold */
+
+.envelope-fold {
+    position: absolute;
+
+    top: -1px;
+    left: 50%;
+
+    width: 305px;
+    height: 305px;
+
+    transform:
+        translateX(-50%)
+        translateY(-153px)
+        rotate(45deg);
+
+    background: #f5f3ef;
+
+    border: 1px solid #ddd;
+}
+
+
+/* Label */
+
+.envelope-label {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    padding: 13px 25px;
+
+    background: white;
+
+    border: 1px solid #ddd;
+
+    border-radius: 7px;
+
+    font-size: 17px;
+
+    color: #333;
+
+    white-space: nowrap;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.05);
+}
+
+
+/* Seal */
+
+.letter-seal {
+    position: absolute;
+
+    left: 50%;
+    bottom: 32px;
+
+    transform: translateX(-50%);
+
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #222;
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 20px;
+
+    box-shadow:
+        0 6px 12px rgba(0, 0, 0, 0.16);
+}
+
+
+/* =========================================================
+   OPEN LETTER
+   ========================================================= */
+
+.real-letter {
+    width: 100%;
+    display: none;
+
+    padding: 0;
+
+    flex-direction: column;
+    align-items: center;
+}
+
+.real-letter.show {
+    display: flex;
+}
+
+
+/*
+THE ACTUAL LETTER.
+
+Important:
+max-width prevents it from becoming wider than the screen.
+margin:auto centers it.
+*/
+
+.letter-paper {
+    width: min(850px, 100%);
+
+    margin: 0 auto;
+
+    padding:
+        clamp(30px, 5vw, 65px)
+        clamp(25px, 6vw, 75px)
+        55px;
+
+    background: #fffdf9;
+
+    border-radius: 4px;
+
+    box-shadow:
+        0 18px 55px rgba(0, 0, 0, 0.1);
+
+    border: 1px solid #e5e1db;
+
+    color: #292929;
+
+    text-align: left;
+
+    overflow-wrap: break-word;
+}
+
+
+/* Date */
+
+.letter-top {
+    display: flex;
+    justify-content: flex-end;
+
+    margin-bottom: 35px;
+
+    font-size: 13px;
+
+    letter-spacing: 1px;
+
+    color: #999;
+}
+
+
+/* Letter title */
+
+.letter-paper h1 {
+    margin-bottom: 28px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: clamp(28px, 5vw, 43px);
+
+    font-weight: 600;
+
+    line-height: 1.15;
+
+    color: #222;
+
+    text-align: center;
+}
+
+
+/* Paragraphs */
+
+.letter-paper .justify {
+    margin-bottom: 22px;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.85;
+
+    color: #333;
+
+    text-align: left;
+
+    word-break: normal;
+    overflow-wrap: break-word;
+}
+
+
+/* Ending */
+
+.letter-ending {
+    margin-top: 35px;
+    margin-bottom: 30px;
+
+    text-align: right;
+}
+
+.letter-ending p {
+    font-size: 15px;
+    color: #555;
+}
+
+
+/* Continue button */
+
+.letter-paper > button {
+    display: block;
+
+    margin: 25px auto 0;
+}
+
+
+/* =========================================================
+   📸 MEMORY PAGE
+   ========================================================= */
+
+/*
+Again, memory page gets its OWN layout instead of inheriting
+the regular .content flex behavior.
+*/
+
+.memories-page {
+    display: none;
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    background:
+        #f3f1ed;
+}
+
+.memories-page.active {
+    display: block;
+}
+
+
+/* Main memory wrapper */
+
+.memories-page .memories-content {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding:
+        60px
+        max(20px, 4vw)
+        80px;
+}
+
+
+/* =========================================================
+   MEMORY TITLE
+   ========================================================= */
+
+.memory-title-box {
+    width: min(750px, 100%);
+
+    text-align: center;
+
+    margin: 0 auto 45px;
+}
+
+.memory-title-box h1 {
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: clamp(34px, 6vw, 58px);
+
+    line-height: 1.1;
+
+    font-weight: 600;
+
+    color: #222;
+
+    margin-bottom: 12px;
+}
+
+.memory-title-box p {
+    color: #777;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   MEMORY GRID
+   ========================================================= */
+
+.memory-grid {
+    width: min(1100px, 100%);
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 38px 28px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   MEMORY CARD
+   ========================================================= */
+
+.memory-card {
+    width: 100%;
+
+    position: relative;
+
+    background: #fff;
+
+    padding: 13px 13px 18px;
+
+    border-radius: 2px;
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.08);
+
+    overflow: visible;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+/* Alternating scrapbook rotations */
+
+.memory-card:nth-child(odd) {
+    transform: rotate(-1.2deg);
+}
+
+.memory-card:nth-child(even) {
+    transform: rotate(1.2deg);
+}
+
+.memory-card:hover {
+    transform:
+        translateY(-7px)
+        rotate(0deg);
+
+    box-shadow:
+        0 20px 35px rgba(0, 0, 0, 0.13);
+
+    z-index: 5;
+}
+
+
+/* =========================================================
+   MEMORY IMAGE
+   ========================================================= */
+
+.memory-image {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+
+    cursor: pointer;
+
+    background: #eee;
+
+    transition:
+        filter 0.2s ease,
+        transform 0.2s ease;
+}
+
+.memory-image:hover {
+    filter: brightness(0.95);
+}
+
+
+/* =========================================================
+   MEMORY CAPTION
+   ========================================================= */
+
+.caption {
+    margin: 14px 5px 2px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    color: #444;
+
+    text-align: left;
+}
+
+
+/* =========================================================
+   SCRAPBOOK TAPE
+   ========================================================= */
+
+.tape {
+    position: absolute;
+
+    width: 72px;
+    height: 21px;
+
+    top: -10px;
+
+    background: rgba(215, 211, 200, 0.72);
+
+    z-index: 3;
+
+    box-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.04);
+}
+
+.tape-left {
+    left: 20px;
+
+    transform: rotate(-7deg);
+}
+
+.tape-right {
+    right: 20px;
+
+    transform: rotate(7deg);
+}
+
+
+/* =========================================================
+   MEMORY CONTINUE BUTTON
+   ========================================================= */
+
+.memories-content > button {
+    margin-top: 55px;
+
+    align-self: center;
+
+    min-width: 190px;
+}
+
+
+/* =========================================================
+   MEMORY PHOTO VIEWER
+   ========================================================= */
+
+#memoryViewer {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px;
+
+    background: rgba(0, 0, 0, 0.78);
+
+    backdrop-filter: blur(5px);
+
+    cursor: pointer;
+}
+
+#memoryViewer.show {
+    display: flex;
+}
+
+#expandedMemory {
+    display: block;
+
+    max-width: min(90vw, 1000px);
+    max-height: 85vh;
+
+    object-fit: contain;
+
+    border-radius: 4px;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.35);
+
+    cursor: default;
+}
+
+.memory-close {
+    position: absolute;
+
+    top: 25px;
+    right: 25px;
+
+    width: 45px;
+    height: 45px;
+
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: white;
+    color: #222;
+
+    font-size: 17px;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   PAGE 6
+   ========================================================= */
+
+#danceGif {
+    width: min(260px, 70vw);
+    max-width: 100%;
+
+    display: block;
+
+    margin: 0 auto 20px;
+}
+
+#page6 .text-box h1 {
+    margin-bottom: 20px;
+}
+
+#page6 .text-box p {
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   PARTICLE SCREEN
+   ========================================================= */
+
+/*
+DO NOT TOUCH YOUR PARTICLE JS.
+These rules only make sure the screen stays fullscreen.
+*/
+
+#confettiScreen {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 10000;
+
+    display: none;
+
+    width: 100vw;
+    height: 100vh;
+
+    overflow: hidden;
+
+    background: #000;
+}
+
+#confettiScreen.active {
+    display: block;
+}
+
+#particleCanvas {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+}
+
+#confettiInstruction {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+
+    color: white;
+
+    pointer-events: none;
+}
+
+#confettiInstruction p {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+#confettiInstruction span {
+    font-size: 13px;
+    color: #aaa;
+}
+
+#clickCounter {
+    position: absolute;
+
+    bottom: 30px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: white;
+
+    font-size: 13px;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   RESPONSIVE — TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .memory-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 30px 22px;
+    }
+
+    .letter-paper {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE — PHONE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .page > .content {
+        padding: 25px 15px;
+    }
+
+
+    /* General box */
+
+    .text-box {
+        padding: 30px 22px;
+
+        border-radius: 20px;
+    }
+
+
+    /* PIN */
+
+    .pin-box {
+        padding: 35px 23px;
+    }
+
+    #pinInput {
+        font-size: 20px;
+    }
+
+
+    /* Letter */
+
+    .letter-page .letter-content {
+        padding:
+            30px
+            14px
+            50px;
+    }
+
+    .letter-envelope {
+        width: 90vw;
+        max-width: 380px;
+
+        height: 235px;
+    }
+
+    .envelope-label {
+        font-size: 15px;
+    }
+
+    .letter-paper {
+        padding:
+            30px
+            22px
+            40px;
+    }
+
+    .letter-top {
+        margin-bottom: 25px;
+    }
+
+    .letter-paper h1 {
+        font-size: 30px;
+        margin-bottom: 23px;
+    }
+
+    .letter-paper .justify {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+
+    /* Memories */
+
+    .memories-page .memories-content {
+        padding:
+            35px
+            15px
+            60px;
+    }
+
+    .memory-title-box {
+        margin-bottom: 32px;
+    }
+
+    .memory-title-box h1 {
+        font-size: 38px;
+    }
+
+    .memory-grid {
+        grid-template-columns: 1fr;
+
+        width: min(430px, 100%);
+
+        gap: 30px;
+    }
+
+    .memory-card {
+        width: 100%;
+    }
+
+    .caption {
+        font-size: 13px;
+    }
+
+    .memories-content > button {
+        margin-top: 40px;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    .text-box {
+        padding: 25px 18px;
+    }
+
+    .letter-paper {
+        padding:
+            25px
+            18px
+            35px;
+    }
+
+    .letter-paper h1 {
+        font-size: 27px;
+    }
+
+    .letter-paper .justify {
+        font-size: 14px;
+    }
+
+    .memory-title-box h1 {
+        font-size: 33px;
+    }
+}
+
+/* =========================================================
+   PIN CLICK FIX
+   ========================================================= */
+
+#page3pin {
+    position: relative;
+    z-index: 20;
+}
+
+#page3pin .content {
+    position: relative;
+    z-index: 21;
+}
+
+#page3pin .pin-box {
+    position: relative;
+    z-index: 22;
+}
+
+#page3pin .unlock-button {
+    position: relative;
+    z-index: 23;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+#confettiScreen {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+
+    z-index: 99999;
+
+    display: none;
+    overflow: hidden;
+
+    background: #000;
+}
+
+#confettiScreen.show {
+    display: block;
+}

@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>madebyFiona</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+    <!-- PAGE 1 -->
+
+
+<section class="page active" id="page1">
+
+    <div class="content">
+
+        <img src="welcome.gif" id="welcomeGif">
+
+        <div class="text-box">
+
+            <h1>Who are you?</h1>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Your name"
+            >
+
+            <button onclick="enterName()">
+                Enter
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- PAGE 2 -->
+
+    <section class="page" id="page2">
+
+        <div class="content">
+<div class="text-box">
+            <img src="jumping cat.gif" id="jumpingGif">
+            <h1>YAY IT'S YOU!!!</h1>
+
+            <h2>happyy borthdayayyayy</h2>
+
+            <p>Do u want to know something?</p>
+
+            <div class="button-group">
+
+                <button onclick="chooseYes()">
+                    Yes!!😎
+                </button>
+
+                <button onclick="chooseNo()">
+                    No😑
+                </button>
+
+            </div>
+</div>
+        </div>
+
+    </section>
+
+<!-- PAGE 3 : SECRET PIN -->
+
+<section class="page" id="page3pin">
+
+    <div class="content">
+
+        <div class="text-box pin-box">
+
+            <div class="lock-icon">🔐</div>
+
+            <h1>Waittt...</h1>
+
+            <p class="pin-title">
+                There's something waiting for you.
+            </p>
+
+            <p class="pin-hint">
+                HINT: What date is your birthday?
+                <br>
+                <span>MAX 6 NUMBERS</span>
+            </p>
+
+            <input
+                type="password"
+                id="pinInput"
+                placeholder="Enter the secret PIN"
+                maxlength="6"
+                inputmode="numeric"
+                onkeydown="if(event.key === 'Enter') checkPin()"
+            >
+
+            <p id="pinError"></p>
+
+            <button onclick="checkPin()" class="unlock-button">
+                Unlock 🔓
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+   
+
+    <!-- PAGE 3A : NO -->
+
+    <section class="page" id="page3no">
+
+        <div class="content">
+<div class="text-box">
+            <img src="sad cat.gif" id="sadGif">
+        
+            <h1>ok bro</h1>
+
+            <p>I KNEW U WERE GONNA CLICK THIS GENDUTTTTTTT. Go back. Don't click no on the next. </p>
+
+            <button onclick="returnToStart()">
+                RETURN
+            </button>
+
+        </div>
+</div>
+    </section>
+
+
+<!-- PAGE 3B : YES / LETTER -->
+
+<section class="page letter-page" id="page3yes">
+
+    <div class="content letter-content">
+
+        <!-- CLOSED LETTER -->
+        <div class="letter-envelope" id="letterEnvelope" onclick="openLetter()">
+
+            <div class="envelope-paper">
+                <div class="envelope-fold"></div>
+
+                <div class="envelope-label">
+                    <span>for you fatty</span>
+                </div>
+
+                <div class="letter-seal">
+                    ✦
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- OPEN LETTER -->
+        <div class="real-letter" id="realLetter">
+
+            <div class="letter-paper">
+
+                <div class="letter-top">
+                    <span>29 . 08 . 2026</span>
+                </div>
+
+                <h1>Happy Birthdayyyyy</h1>
+
+                <p class="justify">
+                    Hi faty, I wanted to let you know happy birthday yaya!! I know we've just started reconnecting again after about a year and I'm sure many things have changed! But I'm typing this message anyway, hoping it'll find you well. Genuinely, I'm very happy to see how well you're doing until today, because to see you happy also makes me happy yayyayayzz
+                </p>
+
+                <p class="justify">
+                    One thing I've learned is that loving your friend means choosing them even when things aren't perfect. So, thank you for being someone worth choosing again and again. I hope you never underestimate the impact you have on the people around you. Sometimes you probably don't even realize how much your presence means. (Proverbs Series Chapter 3) When God created you, he created you with intentionality, with beauty, with design. God loves the way you look. God loves the way he designed you. And you have his likeness in you, which means you bear the image of God. So keep becoming the person God created you to be, even when the world tries to tell you to become someone else. I'm really proud of the person you're becoming, and I hope you continue to grow without losing the parts of you that make you, you. 
+                </p>
+
+                <p class="justify">
+                    I still remember when we used to play games while calling every week, although now when I think about it I realized how unemployed we looked... I never regretted spending those free times with you. One day we play together again yaayaya yay. Even though life is probably going to get busier and we'll both have our own things going on, I hope we never become complete strangers again. I hope we're still able to randomly talk, laugh about stupid things, and catch up even after a long time. I know you're probably worried or going to worry about university/major/study options for the future, but I just want to let you know that I'm here for you yaa. And if you don't feel good talking about it, I want to remind you that God is with you, always. I hope you know that everything will be okay, it's all in His hands. When you feel like giving up, remember God will never give up no you. Trust His plan, (Deuteronomy 31:8) He will never forsake you.
+                </p>
+
+                <p class="justify">
+                    (3 John 13-14) I have much to write to you, but I do not want to do so with pen and ink. I hope to see you soon, and we will talk face to face. Don't forget to pray today yaa, you are my Philippians 1:3! I thank my God every time I remember you. From the bottom of my heart, thank you for everything until now ya gendut, it has already been 2 years. Two years sounds like a long time, but somehow it also feels like it went by so quickly. I'm really grateful that, after everything, we're still here and still have a chance to make more memories together. Hope we can grow together until you graduate! too bad so sad haha
+                </p>
+
+                <div class="letter-ending">
+                    <p>- from fio ga gendut </p>
+                </div>
+
+                <button onclick="nextPage('page4')">
+                    Continue to our memories
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PAGE 4 : MEMORIES -->
+
+<section class="page memories-page" id="page4">
+
+    <div class="content memories-content">
+
+        <!-- TITLE -->
+        <div class="memory-title-box">
+            <h1>our memoriezzz</h1>
+
+            <p>
+                yes i downloaded all pics all over again.
+            </p>
+        </div>
+
+
+        <!-- MEMORY SCRAPBOOK -->
+
+        <div class="memory-grid">
+
+            <div class="memory-card">
+                <div class="tape tape-left"></div>
+
+                <img src="IMG-20240810-WA0014.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    Project Exhibition 2024 INI KAYAK ONE OF OUR FIRST TIMES MEETING JG kamu main keyboard keren banget
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-right"></div>
+
+                <img src="IMG-20241211-WA0038.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    Farewell OSIS 2024!! Autis ya kita fotonya pake accessories aneh
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-left"></div>
+
+                <img src="IMG-20241211-WA0052.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    Farewell OSIS 2024 again.. iya i keren jadi panitia ga kayak u gendut
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-right"></div>
+
+                <img src="IMG-20250110-WA0020(1).jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    Last OSIS event... iya i nangis yaudah sih gendut.. aku sedih banget pas itu gabisa tugas sama u lagi
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-left"></div>
+
+                <img src="IMG-20250412-WA0016(1).jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    soccerrrrr keknya the only pic dimana u sebelah i pas lagi foto... kamu mainnya keren banget amil
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-right"></div>
+
+                <img src="IMG-20250509-WA0003(1).jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    golden hour eh gatau i lupa nama lagunya ehhehehe i recorded ur song its still in my phone somewhere!! i proud banget pas lagi nontoh
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-left"></div>
+
+                <img src="IMG-20251122-WA0014.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    ini the baby pic u ever sent me... the Oentoro siblings.. still dont know why nama u ga ada Oentoro nya...
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-right"></div>
+
+                <img src="IMG-20260608-WA0032(1).jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    my graduationnn yayay very hapy u dateng!
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-left"></div>
+
+                <img src="IMG-20260816-WA0001.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    TELFON 12 JAM ini core memory banget pas lagi sering main game... trus next daynya juga sekolah..
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-right"></div>
+
+                <img src="IMG-20260816-WA0002.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    TIMMYY trus u kasih ke belix.. i think he's scared of it
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-left"></div>
+
+                <img src="IMG-20260816-WA0004.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    mainn lagi jail game gajelas krn u main gamesnya aneh-aneh i ikutin aja
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-right"></div>
+
+                <img src="IMG-20260816-WA0005.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    VALOOOO ini kita selfi pake ur cypher cam.. for funsies
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-left"></div>
+
+                <img src="IMG-20260816-WA0006.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    OUR FLOWER GARDEN DI MINECRAFTTT
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-right"></div>
+
+                <img src="IMG-20260816-WA0007.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    kita selfie di flower garden yayayyay
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-left"></div>
+
+                <img src="IMG-20260816-WA0008.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    ur graduationnnn.. sedih banget aku RAME BANGET PAS MAU FOTO
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-right"></div>
+
+                <img src="20260130_173708.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    pas lorcup smp gatau kenapa u belom pulang...?
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-left"></div>
+
+                <img src="20240810_123015.jpg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    OPEN HOUSEEEE 2024 aku visit ruangan school tour
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-right"></div>
+
+                <img src="WhatsApp Image 2026-08-17 at 16.41.49.jpeg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    soccer againnnn mayan deket lah pas lagi foto
+                </p>
+            </div>
+
+
+            <div class="memory-card">
+                <div class="tape tape-left"></div>
+
+                <img src="WhatsApp Image 2026-08-17 at 16.40.43.jpeg"
+                     class="memory-image"
+                     onclick="openMemory(this)">
+
+                <p class="caption">
+                    IDK I KETEMU THIS SS keknya kepencet pas itu but i think its one of the first times kita call
+                </p>
+            </div>
+
+        </div>
+
+
+        <button onclick="nextPage('page6')">
+            Continue
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- PAGE 6 -->
+
+<section class="page" id="page6">
+
+    <div class="content">
+
+        <div class="text-box">
+
+            <img src="dance.gif" id="danceGif">
+
+            <h1>
+                Again,
+                happy birthdayyyyyyyyy <span id="finalName"></span>
+            </h1>
+
+            <p>
+                I hope you have an amazing day yaaya,
+                don't forget to eat and sleep well today!
+            </p>
+
+            <button onclick="startOver()">
+                Start Over (why tho kan u udah liat semuanya.. banyak mau makanya gendut)
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SECRET PARTICLE SCREEN -->
+
+<div id="confettiScreen">
+
+    <canvas id="particleCanvas"></canvas>
+
+    <div id="confettiInstruction">
+        <p>hmmmmmmm apyah</p>
+        <span>move your mouse</span>
+    </div>
+
+    <div id="clickCounter"></div>
+
+</div>
+
+<!-- MEMORY PHOTO VIEWER -->
+
+<div id="memoryViewer" onclick="closeMemory()">
+
+    <button
+        class="memory-close"
+        onclick="event.stopPropagation(); closeMemory()"
+    >
+        🤔
+    </button>
+
+    <img id="expandedMemory">
+
+</div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
